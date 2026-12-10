@@ -117,15 +117,19 @@ New schema changes go in a new numbered SQL file (`007_...sql`), applied with Su
 
 Imported so far: **Chattogram (venue 2)**: 36 assets, 1 Pitch Clay record, 34 staff, 92 photos.
 
+Services, account setup, current status and the starter message for a new Claude account: **`docs/HANDOFF.md`**.
+
 ## Open items
 - More venues, when Shahin says they're ready.
 - National Pitch Clay data source.
 - The meaning of "January 2026 Quantity".
 - Rework the Issues tab after the Chairman's feedback.
 - Leaked-password protection is disabled in Supabase Auth (may need a paid plan).
+- The free Supabase plan pauses after about a week idle. Restore it with Supabase MCP `restore_project` (takes a few minutes), or upgrade to Pro.
 
 ## Other docs
 - `docs/SETUP-SUPABASE.md`: setup notes.
 - `docs/PLAN-NEXT.md`: agreed plan.
 - `docs/IMPORT-LOG.md`: import history.
+- `docs/HANDOFF.md`: services, status and how to continue in a new Claude account.
 - `docs/forms/`: the venue data Excel form.
