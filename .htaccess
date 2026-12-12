@@ -8,7 +8,7 @@ DirectoryIndex index.html
 RewriteEngine On
 
 # Keep project files private: only the app is public.
-RewriteRule ^(\.git|docs|supabase|scripts)(/.*)?$ - [F,L]
+RewriteRule ^(\.git|\.github|docs|supabase|scripts)(/.*)?$ - [F,L]
 RewriteRule ^(README\.md|CLAUDE\.md|package\.json|\.gitignore|\.htaccess)$ - [F,L]
 
 # Serve app/ at the site root

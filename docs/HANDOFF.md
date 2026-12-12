@@ -74,7 +74,7 @@ Claude Code works too: clone the repo on your computer and open the folder. It r
 3. **National Pitch Clay figures:** they come from central data, not from adding up the venues. The source is still to be provided.
 4. **Issues tab:** rework it after the Chairman's feedback.
 5. **Invite the Chairman and central members:** use Users & access → Invite a person.
-6. **Supabase pauses** after about a week with no use (free plan); this happened on 6 December. Pick one:
+6. **Supabase pauses** after about a week with no use (free plan); this happened on 6 December. **Done 12 Dec:** a GitHub Action (`.github/workflows/keep-supabase-awake.yml`) reads one row every 3 days. Other options if needed:
    - Upgrade to Pro (about $25/month; it never pauses, and adds daily backups and leaked-password protection).
    - Have Claude set a scheduled task that runs a tiny check every 3 days.
 

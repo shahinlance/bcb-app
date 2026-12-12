@@ -125,7 +125,7 @@ Services, account setup, current status and the starter message for a new Claude
 - The meaning of "January 2026 Quantity".
 - Rework the Issues tab after the Chairman's feedback.
 - Leaked-password protection is disabled in Supabase Auth (may need a paid plan).
-- The free Supabase plan pauses after about a week idle. Restore it with Supabase MCP `restore_project` (takes a few minutes), or upgrade to Pro.
+- The free Supabase plan pauses after about a week idle. A GitHub Action (`.github/workflows/keep-supabase-awake.yml`) reads one row every 3 days to prevent this. If it still pauses, restore it with Supabase MCP `restore_project` (takes a few minutes), or upgrade to Pro.
 
 ## Other docs
 - `docs/SETUP-SUPABASE.md`: setup notes.
